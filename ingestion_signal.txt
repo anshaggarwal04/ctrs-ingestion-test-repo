@@ -1,0 +1,1 @@
+Ingestion test signal: 2026-05-10 13:12:00. This should be indexed by CTRS.
